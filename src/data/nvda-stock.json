@@ -1,0 +1,21 @@
+{
+  "symbol": "NVDA",
+  "companyName": "NVIDIA Corporation",
+  "currentPrice": 495.22,
+  "previousClose": 487.84,
+  "change": 7.38,
+  "changePercent": 1.51,
+  "dayHigh": 498.75,
+  "dayLow": 485.30,
+  "volume": 45820000,
+  "marketCap": "1.22T",
+  "fiftyTwoWeekHigh": 502.66,
+  "fiftyTwoWeekLow": 108.13,
+  "historicalData": [
+    { "date": "2024-11-25", "price": 480.12 },
+    { "date": "2024-11-26", "price": 483.45 },
+    { "date": "2024-11-27", "price": 485.67 },
+    { "date": "2024-11-28", "price": 487.84 },
+    { "date": "2024-11-29", "price": 495.22 }
+  ]
+}
